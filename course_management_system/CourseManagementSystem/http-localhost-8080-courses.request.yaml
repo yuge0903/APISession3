@@ -1,0 +1,6 @@
+$kind: http-request
+name: http://localhost:8080/courses
+description: ""
+url: http://localhost:8080/courses
+method: GET
+order: 3412091080152711

@@ -1,0 +1,19 @@
+$kind: http-request
+name: http://localhost:8080/courses
+description: ""
+url: http://localhost:8080/courses
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"id\":3,\r
+
+    \    \"title\":\"Spring MVC\",\r
+
+    \    \"status\":\"OPEN\",\r
+
+    \    \"instructorId\":1\r
+
+    }"
+order: 4448822727874038

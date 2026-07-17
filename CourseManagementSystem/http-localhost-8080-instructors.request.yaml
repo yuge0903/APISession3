@@ -1,0 +1,6 @@
+$kind: http-request
+name: http://localhost:8080/instructors
+description: ""
+url: http://localhost:8080/instructors
+method: GET
+order: 1784301472454

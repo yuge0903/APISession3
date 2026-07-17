@@ -1,0 +1,17 @@
+$kind: http-request
+name: http://localhost:8080/instructors/3
+description: ""
+url: http://localhost:8080/instructors/3
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \    \"id\":3,\r
+
+    \    \"name\":\"Le Van C Updated\",\r
+
+    \    \"email\":\"new@gmail.com\"\r
+
+    }"
+order: 2992062364390848
